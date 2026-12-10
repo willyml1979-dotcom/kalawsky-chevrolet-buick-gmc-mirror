@@ -1,7 +1,7 @@
 {
   "dealership": "Kalawsky Chevrolet Buick Gmc",
-  "generated_at": "2026-12-10T02:26:31",
-  "vehicle_count": 170,
+  "generated_at": "2026-12-10T02:37:08",
+  "vehicle_count": 178,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -148,6 +148,20 @@
       "condition": "new",
       "price": 56984.0,
       "price_currency": "CAD"
+    },
+    {
+      "name": "Chevrolet Silverado 2027 for salein Castlegar",
+      "vin": "3GCUKHEN1VG111190",
+      "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/new/e0e7c94fe1d3.html",
+      "condition": "new",
+      "price": 105869.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "GMC Sierra 1500 2027 for salein Castlegar",
+      "vin": "3GTUUPE8XVG125538",
+      "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/new/2aa1dc17c643.html",
+      "condition": "new"
     },
     {
       "name": "2014 Jeep Wrangler 4WD 4dr Rubiconin Castlegar",
@@ -536,28 +550,6 @@
     },
     {
       "name": "2026 Buick Encore GX Sport Touringin Castlegar",
-      "vin": "KL4AMESL9TB301110",
-      "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/new/2671be46d205.html",
-      "year": 2026,
-      "make": "Buick",
-      "model": "Encore GX",
-      "condition": "new",
-      "price": 38000.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Buick Encore GX Sport Touringin Castlegar",
-      "vin": "KL4AMESL2TB300381",
-      "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/new/35a939fb8d9e.html",
-      "year": 2026,
-      "make": "Buick",
-      "model": "Encore GX",
-      "condition": "new",
-      "price": 40879.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Buick Encore GX Sport Touringin Castlegar",
       "vin": "KL4AMESL2TB305757",
       "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/new/3fa41ab780a4.html",
       "year": 2026,
@@ -880,6 +872,28 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New 2026 Chevrolet Colorado Trail Boss Crew 4wdin Castlegar",
+      "vin": "1GCPTEEK9T1333115",
+      "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/new/497d67bd8488.html",
+      "year": 2026,
+      "make": "Chevrolet",
+      "model": "Colorado",
+      "condition": "new",
+      "price": 57604.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Chevrolet Colorado Trail Boss Crew 4wdin Castlegar",
+      "vin": "1GCPTEEK5T1339655",
+      "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/new/0220f2b9b5a5.html",
+      "year": 2026,
+      "make": "Chevrolet",
+      "model": "Colorado",
+      "condition": "new",
+      "price": 49999.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 Chevrolet Colorado ",
       "vin": "1GCPTFEK0T1328052",
       "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/new/77cef70dd72f.html",
@@ -888,17 +902,6 @@
       "model": "Colorado",
       "condition": "new",
       "price": 67434.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Silverado RSTin Castlegar",
-      "vin": "3GCUKEED4TG508170",
-      "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/new/ff82798d28a8.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Silverado",
-      "condition": "new",
-      "price": 71084.0,
       "price_currency": "CAD"
     },
     {
@@ -943,6 +946,39 @@
       "model": "Silverado",
       "condition": "new",
       "price": 70754.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Chevrolet Silverado LTin Castlegar",
+      "vin": "1GCUKDE80TZ584708",
+      "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/new/a68d78a9f8c1.html",
+      "year": 2026,
+      "make": "Chevrolet",
+      "model": "Silverado",
+      "condition": "new",
+      "price": 65485.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Chevrolet Silverado LTin Castlegar",
+      "vin": "1GCUKDE80TZ585230",
+      "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/new/0a38352b89b3.html",
+      "year": 2026,
+      "make": "Chevrolet",
+      "model": "Silverado",
+      "condition": "new",
+      "price": 65485.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Chevrolet Silverado RSTin Castlegar",
+      "vin": "1GCUKEED3TZ561538",
+      "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/new/b9333a222a10.html",
+      "year": 2026,
+      "make": "Chevrolet",
+      "model": "Silverado",
+      "condition": "new",
+      "price": 71015.0,
       "price_currency": "CAD"
     },
     {
@@ -1023,6 +1059,28 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New 2026 Chevrolet Silverado 1500 Crew Rst 4wdin Castlegar",
+      "vin": "1GCUKEED8TZ537655",
+      "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/new/5f9a84e0186d.html",
+      "year": 2026,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "new",
+      "price": 65985.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Chevrolet Silverado 1500 Crew Rst 4wdin Castlegar",
+      "vin": "1GCUKEED2TZ561059",
+      "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/new/ef050961b985.html",
+      "year": 2026,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "new",
+      "price": 70210.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 Chevrolet Silverado 1500 ",
       "vin": "3GCUKFEL6TG419858",
       "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/new/5f0cc82a9cf8.html",
@@ -1053,17 +1111,6 @@
       "model": "Trailblazer",
       "condition": "new",
       "price": 41779.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet TrailBlazer RSin Castlegar",
-      "vin": "KL79MUSL7TB280998",
-      "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/new/df4255afa7da.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Trailblazer",
-      "condition": "new",
-      "price": 39700.0,
       "price_currency": "CAD"
     },
     {
@@ -1256,17 +1303,6 @@
     {
       "name": "2026 GMC Canyon AT4in Castlegar",
       "vin": "1GTP2DEKXT1322220",
-      "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/new/d3201ad848eb.html",
-      "year": 2026,
-      "make": "GMC",
-      "model": "Canyon",
-      "condition": "new",
-      "price": 60389.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 GMC Canyon AT4in Castlegar",
-      "vin": "1GTP2DEKXT1322220",
       "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/new/8a081ffe82f2.html",
       "year": 2026,
       "make": "GMC",
@@ -1295,6 +1331,28 @@
       "model": "Canyon",
       "condition": "new",
       "price": 64234.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 GMC Canyon At4 Crew Cab 4wdin Castlegar",
+      "vin": "1GTP2DEK2T1337696",
+      "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/new/e6a26c5bc9c5.html",
+      "year": 2026,
+      "make": "GMC",
+      "model": "Canyon",
+      "condition": "new",
+      "price": 63999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 GMC Canyon At4 Crew Cab 4wdin Castlegar",
+      "vin": "1GTP2DEK4T1328773",
+      "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/new/73f96694fe03.html",
+      "year": 2026,
+      "make": "GMC",
+      "model": "Canyon",
+      "condition": "new",
+      "price": 63999.0,
       "price_currency": "CAD"
     },
     {
@@ -1364,6 +1422,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New 2026 GMC Sierra AT4in Castlegar",
+      "vin": "1GT4UVEY2TF448100",
+      "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/new/e5b4fb3a90c2.html",
+      "year": 2026,
+      "make": "GMC",
+      "model": "Sierra",
+      "condition": "new",
+      "price": 110049.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 GMC Sierra ",
       "vin": "3GTUUCEDXTG400358",
       "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/new/2369311c5fb0.html",
@@ -1397,17 +1466,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 GMC Sierra 1500 Elevationin Castlegar",
-      "vin": "3GTUUCED6TG462842",
-      "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/new/572d9897b8c1.html",
-      "year": 2026,
-      "make": "GMC",
-      "model": "Sierra 1500",
-      "condition": "new",
-      "price": 76684.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "New 2026 GMC Sierra 1500 Elevationin Castlegar",
       "vin": "1GTUUCED4TZ430617",
       "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/new/b114b2457826.html",
@@ -1430,6 +1488,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New 2026 GMC Sierra 1500 Elevationin Castlegar",
+      "vin": "3GTUUCED6TG462842",
+      "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/new/0daa20c900dc.html",
+      "year": 2026,
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "condition": "new",
+      "price": 86684.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 GMC Sierra 1500 ",
       "vin": "1GTUUAED4TZ396053",
       "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/new/7f118b7fd6cd.html",
@@ -1438,17 +1507,6 @@
       "model": "Sierra 1500",
       "condition": "new",
       "price": 71829.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 GMC Sierra 3500 HD 4WD Crew Cab Long Box Proin Castlegar",
-      "vin": "1GT4USE78TF328467",
-      "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/new/cda8898f962a.html",
-      "year": 2026,
-      "make": "GMC",
-      "model": "Sierra 3500",
-      "condition": "new",
-      "price": 77049.0,
       "price_currency": "CAD"
     },
     {
@@ -1571,25 +1629,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Chevrolet Equinoxin Castlegar",
-      "vin": "3GNAXSEG2VL126508",
-      "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/new/b6b04024c50d.html",
+      "name": "New 2027 Chevrolet Colorado Trail Boss Crew 4wdin Castlegar",
+      "vin": "1GCPTEEE1V1116624",
+      "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/new/ea491c61a30e.html",
       "year": 2027,
       "make": "Chevrolet",
-      "model": "Equinoxin Castlegar",
+      "model": "Colorado",
       "condition": "new",
-      "price": 48789.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Chevrolet Equinox Awd Activin Castlegar",
-      "vin": "3GNAXSEG6VL192883",
-      "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/new/3ca8916fc36a.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Equinox",
-      "condition": "new",
-      "price": 49139.0,
+      "price": 56984.0,
       "price_currency": "CAD"
     },
     {
@@ -1637,6 +1684,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New 2027 Chevrolet Equinox Lt 1.5t Awdin Castlegar",
+      "vin": "3GNAXPEG1VL162803",
+      "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/new/5aeea65d11ba.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Equinox",
+      "condition": "new",
+      "price": 42359.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2027 Chevrolet Equinox ",
       "vin": "3GNAXSEG6VL192883",
       "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/new/f1d67ebbdfc5.html",
@@ -1645,6 +1703,17 @@
       "model": "Equinox",
       "condition": "new",
       "price": 49139.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Chevrolet Silverado ZR2in Castlegar",
+      "vin": "3GCUKHEN1VG111190",
+      "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/new/72b11a48e3b3.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Silverado",
+      "condition": "new",
+      "price": 105869.0,
       "price_currency": "CAD"
     },
     {
@@ -1681,14 +1750,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Chevrolet Traverse Z71 Awdin Castlegar",
-      "vin": "1GNEVJKS6VJ142308",
-      "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/new/1922f123e22f.html",
+      "name": "New 2027 Chevrolet Traverse Z71 Awdin Castlegar",
+      "vin": "1GNEVJKS5VJ211019",
+      "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/new/c6631161e3a7.html",
       "year": 2027,
       "make": "Chevrolet",
       "model": "Traverse",
       "condition": "new",
-      "price": 65004.0,
+      "price": 65369.0,
       "price_currency": "CAD"
     },
     {
@@ -1723,15 +1792,13 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 GMC Terrainin Castlegar",
-      "vin": "3GKALYEG0VL174777",
-      "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/new/0872be4c9a55.html",
+      "name": "New 2027 GMC Sierra 1500 Crew Cab AT4in Castlegar",
+      "vin": "3GTUUPE8XVG125538",
+      "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/new/cc5280447cee.html",
       "year": 2027,
       "make": "GMC",
-      "model": "Terrainin Castlegar",
-      "condition": "new",
-      "price": 52034.0,
-      "price_currency": "CAD"
+      "model": "Sierra 1500",
+      "condition": "new"
     },
     {
       "name": "2027 GMC Terrain Awd Elevationin Castlegar",
@@ -1797,6 +1864,17 @@
       "model": "Terrain",
       "condition": "new",
       "price": 51904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 GMC Terrain Elevation Awdin Castlegar",
+      "vin": "3GKALUEG4VL222144",
+      "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/new/286c8287ebf7.html",
+      "year": 2027,
+      "make": "GMC",
+      "model": "Terrain",
+      "condition": "new",
+      "price": 48929.0,
       "price_currency": "CAD"
     },
     {
