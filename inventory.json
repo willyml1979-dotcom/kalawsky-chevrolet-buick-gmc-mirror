@@ -1,7 +1,7 @@
 {
   "dealership": "Kalawsky Chevrolet Buick Gmc",
-  "generated_at": "2026-11-18T14:48:18",
-  "vehicle_count": 164,
+  "generated_at": "2026-12-10T02:26:31",
+  "vehicle_count": 170,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -11,6 +11,30 @@
       "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/used/077080be4b6b.html",
       "condition": "used",
       "price": 17999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "GMC Sierra 1500 2015 for salein Castlegar",
+      "vin": "3GTU2VEC4FG479393",
+      "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/used/323a3ad292d4.html",
+      "condition": "used",
+      "price": 25999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "GMC Sierra 1500 2016 for salein Castlegar",
+      "vin": "3GTU2MEC5GG282258",
+      "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/used/353e8044c575.html",
+      "condition": "used",
+      "price": 17999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Ford Escape 2017 for salein Castlegar",
+      "vin": "1FMCU9J93HUA43508",
+      "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/used/1657e50e561f.html",
+      "condition": "used",
+      "price": 15499.0,
       "price_currency": "CAD"
     },
     {
@@ -94,6 +118,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Honda Civic 2023 for salein Castlegar",
+      "vin": "19XFL1H85PE400283",
+      "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/used/8d67f6eeddb9.html",
+      "condition": "used",
+      "price": 27999.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Chevrolet Silverado 1500 2025 for salein Castlegar",
       "vin": "2GCUKDED4S1200191",
       "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/used/3e386dac7792.html",
@@ -129,6 +161,39 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2015 GMC Sierra 1500 4WD Crew Cab 143.5\" SLTin Castlegar",
+      "vin": "3GTU2VEC4FG479393",
+      "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/used/0c5c5af4bf47.html",
+      "year": 2015,
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "condition": "used",
+      "price": 25999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2016 GMC Sierra 1500 4WD Crew Cab All-Terrainin Castlegar",
+      "vin": "3GTU2MEC5GG282258",
+      "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/used/45658d24bb12.html",
+      "year": 2016,
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "condition": "used",
+      "price": 17999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2017 Ford Escape 4WD 4dr Titaniumin Castlegar",
+      "vin": "1FMCU9J93HUA43508",
+      "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/used/f0f38dc112ab.html",
+      "year": 2017,
+      "make": "Ford",
+      "model": "Escape",
+      "condition": "used",
+      "price": 15499.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2018 RAM 1500 Limited 4x4 Crew Cab 5'7\" Box *Ltd Avail*in Castlegar",
       "vin": "1C6RR7PTXJS259954",
       "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/used/d9157cf63e56.html",
@@ -143,17 +208,6 @@
       "name": "2019 Dodge Durango GTin Castlegar",
       "vin": "1C4RDJDG9KC779957",
       "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/used/0b0cfab50cf8.html",
-      "year": 2019,
-      "make": "Dodge",
-      "model": "Durango",
-      "condition": "used",
-      "price": 28000.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 Dodge Durango ",
-      "vin": "1C4RDJDG9KC779957",
-      "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/used/4f9b93f10f8a.html",
       "year": 2019,
       "make": "Dodge",
       "model": "Durango",
@@ -283,17 +337,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Jeep Cherokee Altitude 4x4in Castlegar",
-      "vin": "1C4PJMMXXND527053",
-      "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/used/b678363e0747.html",
-      "year": 2022,
-      "make": "Jeep",
-      "model": "Cherokee",
-      "condition": "used",
-      "price": 23999.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2022 Toyota 4Runner TRD OFF-ROAD W/ KDSS PACKAGEin Castlegar",
       "vin": "JTERU5JR3N6033726",
       "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/used/46d1c473c41b.html",
@@ -349,17 +392,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Chevrolet Silverado 3500HD 4WD Crew Cab Standard Box LTZin Castlegar",
-      "vin": "1GC4YUEY3PF221406",
-      "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/used/ba9e989604f2.html",
-      "year": 2023,
-      "make": "Chevrolet",
-      "model": "Silverado 3500HD",
-      "condition": "used",
-      "price": 71500.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2023 Chevrolet Silverado 2500 HD ",
       "vin": "1GC2YLEY8PF120220",
       "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/new/11cd44941d10.html",
@@ -412,6 +444,17 @@
       "model": "Sierra 1500",
       "condition": "new",
       "price": 58999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Honda Civic Sport Touring CVT Hatchbackin Castlegar",
+      "vin": "19XFL1H85PE400283",
+      "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/used/b369c32a4c7e.html",
+      "year": 2023,
+      "make": "Honda",
+      "model": "Civic",
+      "condition": "used",
+      "price": 27999.0,
       "price_currency": "CAD"
     },
     {
@@ -1463,14 +1506,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Chevrolet Tahoe ",
-      "vin": "1GNS6TKL3VR126069",
-      "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/used/ca840f5748ef.html",
+      "name": "2027 Chevrolet Traversein Castlegar",
+      "vin": "1GNEVJKS5VJ211019",
+      "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/used/05cfcd661c74.html",
       "year": 2027,
       "make": "Chevrolet",
-      "model": "Tahoe",
+      "model": "Traversein Castlegar",
       "condition": "used",
-      "price": 115574.0,
+      "price": 65369.0,
       "price_currency": "CAD"
     },
     {
@@ -1649,14 +1692,23 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 GMC Terrain ",
-      "vin": "3GKALYEG0VL174777",
+      "name": "2027 GMC Sierra 1500in Castlegar",
+      "vin": "3GTUUPE8XVG125538",
+      "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/used/d480bfa9ffa9.html",
+      "year": 2027,
+      "make": "GMC",
+      "model": "Sierra",
+      "condition": "used"
+    },
+    {
+      "name": "2027 GMC Terrainin Castlegar",
+      "vin": "3GKALUEG4VL222144",
       "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/used/645994199998.html",
       "year": 2027,
       "make": "GMC",
-      "model": "Terrain",
+      "model": "Terrainin Castlegar",
       "condition": "used",
-      "price": 52034.0,
+      "price": 48929.0,
       "price_currency": "CAD"
     },
     {
