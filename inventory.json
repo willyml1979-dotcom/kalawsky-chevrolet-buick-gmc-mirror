@@ -1,7 +1,7 @@
 {
   "dealership": "Kalawsky Chevrolet Buick Gmc",
-  "generated_at": "2026-12-10T02:37:08",
-  "vehicle_count": 178,
+  "generated_at": "2026-12-11T00:15:54",
+  "vehicle_count": 175,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -38,14 +38,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "RAM 1500 2018 for salein Castlegar",
-      "vin": "1C6RR7PTXJS259954",
-      "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/used/51869e7239a2.html",
-      "condition": "used",
-      "price": 28999.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Chevrolet Silverado 3500HD 2020 for salein Castlegar",
       "vin": "1GC4YUEY3LF117640",
       "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/used/ed29ba5ec0f7.html",
@@ -62,6 +54,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Chevrolet Silverado 2021 for salein Castlegar",
+      "vin": "1GCPYCEF3MZ411755",
+      "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/used/b061bda425ef.html",
+      "condition": "used",
+      "price": 34999.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Hyundai Kona 2021 for salein Castlegar",
       "vin": "KM8K2CAA1MU671442",
       "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/used/d4a16f42cc93.html",
@@ -75,6 +75,14 @@
       "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/used/0387744a170a.html",
       "condition": "used",
       "price": 53999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Chevrolet Malibu 2022 for salein Castlegar",
+      "vin": "1G1ZG5ST9NF197013",
+      "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/used/8b4fe8317f20.html",
+      "condition": "used",
+      "price": 19499.0,
       "price_currency": "CAD"
     },
     {
@@ -219,17 +227,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2019 Dodge Durango GTin Castlegar",
-      "vin": "1C4RDJDG9KC779957",
-      "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/used/0b0cfab50cf8.html",
-      "year": 2019,
-      "make": "Dodge",
-      "model": "Durango",
-      "condition": "used",
-      "price": 28000.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2019 Dodge Durango ",
       "vin": "1C4RDJDG9KC779957",
       "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/new/4f9b93f10f8a.html",
@@ -270,18 +267,7 @@
       "make": "Chevrolet",
       "model": "Silverado",
       "condition": "used",
-      "price": 36750.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Chevrolet Silverado ",
-      "vin": "1GCPYCEF3MZ411755",
-      "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/used/b061bda425ef.html",
-      "year": 2021,
-      "make": "Chevrolet",
-      "model": "Silverado",
-      "condition": "used",
-      "price": 36750.0,
+      "price": 34999.0,
       "price_currency": "CAD"
     },
     {
@@ -325,18 +311,7 @@
       "make": "Chevrolet",
       "model": "Malibu",
       "condition": "used",
-      "price": 19995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Chevrolet Malibu ",
-      "vin": "1G1ZG5ST9NF197013",
-      "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/used/8b4fe8317f20.html",
-      "year": 2022,
-      "make": "Chevrolet",
-      "model": "Malibu",
-      "condition": "used",
-      "price": 19995.0,
+      "price": 19499.0,
       "price_currency": "CAD"
     },
     {
@@ -362,17 +337,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Toyota 4Runner ",
-      "vin": "JTERU5JR3N6033726",
-      "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/used/f890ec56cdd5.html",
-      "year": 2022,
-      "make": "Toyota",
-      "model": "4Runner",
-      "condition": "used",
-      "price": 54999.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2022 Toyota RAV4 LE AWDin Castlegar",
       "vin": "2T3B1RFV8NC284625",
       "url": "https://willyml1979-dotcom.github.io/kalawsky-chevrolet-buick-gmc-mirror/used/63720dd20084.html",
@@ -380,7 +344,7 @@
       "make": "Toyota",
       "model": "RAV4",
       "condition": "used",
-      "price": 26999.0,
+      "price": 26888.0,
       "price_currency": "CAD"
     },
     {
